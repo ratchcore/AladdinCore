@@ -1,0 +1,16 @@
+# Nichts aus dem Spiel gehoert hierher: keine Spieldateien, keine Bilder daraus, keine fertigen Programme
+bau/
+fertig/
+Spiel/
+dgVoodoo/
+*.exe
+*.dll
+*.iso
+*.bin
+*.cue
+*.crd
+*.zip
+*.log
+art.*
+start.png
+portrait.png
