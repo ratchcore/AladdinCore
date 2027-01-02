@@ -1,5 +1,6 @@
 # Nichts aus dem Spiel gehoert hierher: keine Spieldateien, keine Bilder daraus, keine fertigen Programme
 bau/
+test/
 fertig/
 Spiel/
 dgVoodoo/
@@ -14,3 +15,4 @@ dgVoodoo/
 art.*
 start.png
 portrait.png
+*.raw

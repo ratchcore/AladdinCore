@@ -67,6 +67,7 @@ Den Ordner löschen. Die Spielstände liegen in `Spiel\slots.crd` und `Spiel\slo
 |---|---|
 | `launcher/` | Launcher (C#/WPF): Einrichtung, Updates, Ladebild |
 | `fix/` | Die Modernisierung (C). Sie lädt als `aal.dll` mit dem Spiel und reicht den Ton an die Originaldatei weiter |
+| `tools/` | Testen und Untersuchen, siehe [UEBERGABE.md](UEBERGABE.md) für Entwickler |
 | `build.ps1` | Baut beides zu einer `AladdinCore.exe`, braucht [LLVM-MinGW](https://github.com/mstorsjo/llvm-mingw) |
 
 Neue Version veröffentlichen: Versionsnummer in `launcher/Update.cs` erhöhen, Abschnitt in `CHANGELOG.md` schreiben und ein passendes Tag wie `v1.1` hochladen. GitHub baut die Datei dann aus diesem Quellcode und veröffentlicht sie.

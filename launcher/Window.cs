@@ -309,7 +309,7 @@ class LauncherWindow : Window
     {
         Native.SetProcessDPIAware();
         if (args.Length == 1 && args[0] == "--aktualisiert") { Thread.Sleep(1500); Updater.CleanUp(); }
-        // Hilfsschalter zum Testen: --install <ordner oder iso>, --shot <datei>, --play
+        // Hilfsschalter zum Testen: --install <ordner oder iso>, --apply <breite> <hoehe> <voll|fenster>, --shot <datei>, --play
         if (args.Length == 2 && args[0] == "--install")
         {
             Action<string> log = s => Console.WriteLine(s);
@@ -319,6 +319,12 @@ class LauncherWindow : Window
                 Updater.NeedVoodoo(log);
             }
             catch (Exception ex) { Console.WriteLine(ex.Message); return 1; }
+            return 0;
+        }
+        if (args.Length == 4 && args[0] == "--apply")
+        {
+            Game.Set("Mode", args[3] == "fenster" ? "1" : "0");
+            Game.ApplyFixes(args[3] != "fenster", int.Parse(args[1]), int.Parse(args[2]));
             return 0;
         }
         if (args.Length == 2 && args[0] == "--shot") { Render((FrameworkElement)new LauncherWindow().Content, (int)W, (int)(ArtH + BarH), args[1]); return 0; }
